@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Moni Basketball — Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>🏀 Moni Basketball — Pro</h1>
+    </header>
+
+    <main>
+      <div class="ui-top">
+        <div id="score">Score: 0</div>
+        <div id="highscore">High: 0</div>
+      </div>
+
+      <canvas id="gameCanvas" aria-label="Moni Basketball game"></canvas>
+
+      <div class="controls">
+        <button id="startBtn" class="btn">Start</button>
+        <button id="restartBtn" class="btn secondary">Restart</button>
+        <button id="muteBtn" class="btn secondary">Play Music</button>
+      </div>
+
+      <div id="instruction">Tap the canvas to aim and release to shoot. Drag to control direction on mobile.</div>
+    </main>
+
+    <footer>
+      <small>Made with ❤️ — Moni Basketball (Pro build)</small>
+    </footer>
+  </div>
+
+  <!-- Background music: sample loop (requires user interaction to play in many browsers) -->
+  <audio id="bgAudio" loop crossorigin="anonymous">
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
